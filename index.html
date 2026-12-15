@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Luxury Parfumerie</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">AURA</div>
+        <nav>
+            <a href="#collection">Collection</a>
+            <a href="#story">Our Story</a>
+            <button id="cart-btn" class="cart-toggle">Cart (<span id="cart-count">0</span>)</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="subtitle">ARTISANAL FRAGRANCES</p>
+            <h1>Essence of Timeless Elegance</h1>
+            <p class="description">Hand-blended botanical extracts crafted in small batches to leave an unforgettable trail.</p>
+            <a href="#collection" class="btn-primary">Explore Scents</a>
+        </div>
+    </section>
+
+    <!-- Perfume Collection -->
+    <section id="collection" class="collection">
+        <h2>Signature Collection</h2>
+        
+        <!-- Filter Buttons -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="woody">Woody & Oud</button>
+            <button class="filter-btn" data-filter="floral">Floral</button>
+            <button class="filter-btn" data-filter="fresh">Fresh & Citrus</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="product-grid">
+            <!-- Products injected by script.js -->
+        </div>
+    </section>
+
+    <!-- Brand Story -->
+    <section id="story" class="story">
+        <div class="story-content">
+            <h2>The Art of Perfumery</h2>
+            <p>Every bottle of AURA is macerated for 90 days to ensure depth, longevity, and character. We source sustainable Damask rose, aged Mysore sandalwood, and Calabrian bergamot directly from family-owned farms.</p>
+        </div>
+    </section>
+
+    <!-- Slide-out Shopping Cart -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Bag</h3>
+            <button id="close-cart">&times;</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty-msg">Your bag is currently empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total">Total: $<span id="cart-total">0.00</span></div>
+            <button id="checkout-btn" class="btn-primary full-width">Proceed to Checkout</button>
+        </div>
+    </div>
+    <div id="overlay" class="overlay"></div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 AURA Parfumerie. Hosted on GitHub Pages.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
